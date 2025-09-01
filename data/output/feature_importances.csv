@@ -1,0 +1,192 @@
+Feature,Importance
+stay,0.07262660934854294
+dinner,0.07261780324173403
+coffee,0.06254446983086709
+hotel,0.043989053886364766
+conference hotel,0.030909095490751857
+meeting,0.028399496993225616
+overnight,0.02296848972536601
+flight conference,0.022331054573346974
+ticket,0.022262646360533333
+dinner meeting,0.022233992797044248
+computer accessories,0.022177846264267335
+accessories,0.021093347217699662
+training course,0.020013991725857896
+expense,0.019451205958437048
+misc,0.018252713223495323
+client,0.01807722208166202
+flight,0.01792194589635454
+conference,0.01756509327274595
+airport,0.01685321636458016
+misc expense,0.01683902639290995
+train ticket,0.01675616525257869
+airport hotel,0.01668924588187338
+pens,0.015576700837102891
+overnight stay,0.015347314374254602
+computer,0.01528932947399694
+printer paper,0.014873146474927325
+taxi,0.0147878362886088
+client dinner,0.013879191610563897
+notebooks,0.013569523772968
+latte,0.013454965820112921
+train,0.01345271084775291
+course,0.013315382309002404
+training,0.013270082043194601
+morning,0.013251897328391334
+team,0.012991380991173489
+software subscription,0.012305311142996853
+morning latte,0.012261117937807577
+subscription,0.011906205741782265
+printer,0.011795325012253131
+pens notebooks,0.01125304964429906
+coffee meeting,0.010660326800804754
+software,0.010500810399279985
+taxi airport,0.010436137881072994
+lunch team,0.00987984715602636
+business trip,0.008245195491791044
+stay business,0.006761357273885557
+office supplies,0.006757897145421521
+trip,0.006246479151264251
+team coffee,0.006075716549256533
+meeting client,0.005732916916907586
+paper,0.00570806254703966
+supplies,0.005672024698754596
+break,0.005329468909256189
+lunch,0.005166531404071545
+supplies printer,0.0046336680732881755
+business,0.004524886104475894
+hotel stay,0.004388135782186914
+coffee break,0.004138568062444391
+amazon,0.0012818336709594122
+delta airlines,0.001152509040753115
+starbucks,0.0010937429814246362
+depot,0.0006382812488288596
+hotel starbucks,0.0006053410472013464
+delta,0.0005216048157671684
+expense uber,0.0004835848999793071
+office depot,0.0004657224793079607
+notebooks amazon,0.00045271749266085406
+Amount,0.0004272987931014963
+airlines,0.00042470527167367904
+course uber,0.0004046955403472527
+accessories marriott,0.00040295060154892787
+trip mcdonalds,0.0003852364612491987
+mcdonalds,0.00036075564581108103
+team delta,0.0003543935068030243
+trip starbucks,0.00033068727948149315
+ticket amazon,0.00026989428140819944
+expense marriott,0.0002639766704828517
+conference office,0.00024437703754589423
+expense starbucks,0.00022664663627315284
+expense delta,0.00022211177568849132
+dinner starbucks,0.00018642323547234717
+paper amazon,0.00017381556393846438
+accessories office,0.0001687033629603474
+office,0.00016806157872346425
+DayOfWeek,0.000168003461621067
+paper mcdonalds,0.00016745933119910746
+conference mcdonalds,0.0001556640605851942
+hotel marriott,0.00014406619642425928
+notebooks office,0.00014310566250455152
+hotel uber,0.0001379021502422908
+marriott,0.000133153185550504
+notebooks delta,0.00012991383534598146
+dinner delta,0.00012954237236695461
+course office,0.00012173040592597434
+team amazon,0.00012043230004463024
+ticket mcdonalds,0.0001174907420558445
+meeting amazon,0.00011318658230420329
+dinner mcdonalds,0.00010974429306545345
+meeting starbucks,0.00010948233150840006
+hotel mcdonalds,7.771750163479485e-05
+team uber,5.1733526413307876e-05
+team marriott,4.5556388931122004e-05
+hotel amazon,3.4592546502142555e-05
+break office,2.581814147130313e-05
+uber,2.5681457552725628e-05
+Is_Holiday,1.5718828702359773e-05
+conference delta,0.0
+conference uber,0.0
+client office,0.0
+accessories amazon,0.0
+conference amazon,0.0
+break delta,0.0
+break amazon,0.0
+accessories uber,0.0
+accessories starbucks,0.0
+accessories delta,0.0
+break starbucks,0.0
+break marriott,0.0
+break mcdonalds,0.0
+break uber,0.0
+client amazon,0.0
+client delta,0.0
+client marriott,0.0
+client mcdonalds,0.0
+client uber,0.0
+client starbucks,0.0
+accessories mcdonalds,0.0
+dinner office,0.0
+dinner marriott,0.0
+dinner amazon,0.0
+course starbucks,0.0
+course mcdonalds,0.0
+course marriott,0.0
+course delta,0.0
+course amazon,0.0
+conference marriott,0.0
+conference starbucks,0.0
+notebooks uber,0.0
+notebooks starbucks,0.0
+notebooks mcdonalds,0.0
+notebooks marriott,0.0
+meeting marriott,0.0
+meeting uber,0.0
+latte delta,0.0
+latte amazon,0.0
+hotel office,0.0
+hotel delta,0.0
+expense amazon,0.0
+dinner uber,0.0
+expense mcdonalds,0.0
+expense office,0.0
+meeting office,0.0
+meeting mcdonalds,0.0
+meeting delta,0.0
+latte marriott,0.0
+latte starbucks,0.0
+latte office,0.0
+latte mcdonalds,0.0
+latte uber,0.0
+paper marriott,0.0
+paper delta,0.0
+subscription starbucks,0.0
+stay uber,0.0
+subscription amazon,0.0
+subscription delta,0.0
+subscription marriott,0.0
+subscription mcdonalds,0.0
+stay office,0.0
+stay starbucks,0.0
+paper uber,0.0
+paper office,0.0
+stay amazon,0.0
+stay delta,0.0
+stay marriott,0.0
+stay mcdonalds,0.0
+paper starbucks,0.0
+subscription office,0.0
+subscription uber,0.0
+ticket marriott,0.0
+ticket delta,0.0
+team mcdonalds,0.0
+team office,0.0
+team starbucks,0.0
+ticket uber,0.0
+ticket starbucks,0.0
+ticket office,0.0
+trip amazon,0.0
+trip marriott,0.0
+trip delta,0.0
+trip uber,0.0
+trip office,0.0

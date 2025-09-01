@@ -1,0 +1,12 @@
+Sample,Text,Word,Score
+1,conference hotel office depot,hotel,-0.07229162856015457
+1,conference hotel office depot,conference,-0.04496275503412045
+1,conference hotel office depot,depot,-0.001250625679673211
+1,conference hotel office depot,office,-0.0006778377963089484
+2,computer accessories marriott,accessories,-0.06520444242867608
+2,computer accessories marriott,computer,-0.046221090471262605
+2,computer accessories marriott,marriott,0.006078561805560375
+3,pens and notebooks mcdonalds,notebooks,-0.04862674822429149
+3,pens and notebooks mcdonalds,pens,-0.04270305246666131
+3,pens and notebooks mcdonalds,and,0.0015620496915020633
+3,pens and notebooks mcdonalds,mcdonalds,0.0014525519007811132

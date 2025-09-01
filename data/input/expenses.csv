@@ -1,0 +1,1001 @@
+Date,Employee_ID,Vendor,Description,Amount,Category
+2025-03-27,E007,Office Depot,Pens and notebooks,260.77,Office Supply
+2025-07-04,E002,Starbucks,Morning latte,402.2,Beverages
+2025-04-03,E004,Office Depot,Coffee meeting with client,25.81,Beverages
+2024-05-04,E010,McDonalds,Taxi from airport to hotel,65.84,Travel
+2024-01-17,E005,Amazon,Software subscription,228.17,Miscellaneous
+2025-03-31,E002,Amazon,Team coffee break,116.96,Beverages
+2024-07-16,E001,Starbucks,Taxi from airport to hotel,328.08,Travel
+2025-06-10,E001,Amazon,Software subscription,270.24,Miscellaneous
+2024-06-21,E007,Starbucks,Pens and notebooks,123.43,Office Supply
+2024-07-13,E001,Uber,Training course,270.14,Miscellaneous
+2025-02-14,E004,Starbucks,Morning latte,624.6561975036446,Beverages
+2024-12-26,E006,Uber,Morning latte,396.32,Beverages
+2024-03-12,E007,McDonalds,Dinner meeting,428.97,Food
+2024-11-26,E009,Uber,Software subscription,18.35,Miscellaneous
+2024-09-27,E002,Amazon,Overnight stay,158.37,Accommodation
+2024-11-26,E004,McDonalds,Conference hotel,246.56,Accommodation
+2024-10-04,E007,Office Depot,Overnight stay,426.17,Accommodation
+2024-07-12,E001,Starbucks,Misc expense,421.95,Miscellaneous
+2025-06-08,E006,Amazon,Computer accessories,146.59,Office Supply
+2024-05-22,E009,Uber,Office supplies: printer paper,13.6,Office Supply
+2024-08-10,E003,Delta Airlines,Lunch with team,375.86,Food
+2024-04-21,E005,Office Depot,Taxi from airport to hotel,422.89,Travel
+2025-01-04,E010,Office Depot,Flight to conference,444.33,Travel
+2024-02-17,E006,Amazon,Conference hotel,308.74,Accommodation
+2025-06-02,E006,Starbucks,Team coffee break,2383.982055027341,Beverages
+2024-06-22,E004,Office Depot,Morning latte,727.5585379592177,Beverages
+2024-01-18,E002,Marriott,Office supplies: printer paper,467.2,Office Supply
+2025-01-20,E009,Delta Airlines,Morning latte,136.72,Beverages
+2025-08-11,E008,Amazon,Office supplies: printer paper,181.87,Office Supply
+2024-11-03,E004,Marriott,Training course,203.94,Miscellaneous
+2024-04-10,E005,Amazon,Office supplies: printer paper,260.74,Office Supply
+2025-05-18,E008,Delta Airlines,Lunch with team,413.6,Food
+2025-07-12,E009,Amazon,Office supplies: printer paper,192.29,Office Supply
+2025-04-03,E007,Delta Airlines,Flight to conference,49.28,Travel
+2024-01-20,E009,Office Depot,Client dinner,271.44,Food
+2025-01-25,E010,Marriott,Client dinner,411.49,Food
+2024-01-17,E004,McDonalds,Software subscription,383.2,Miscellaneous
+2025-03-03,E001,Delta Airlines,Pens and notebooks,204.99,Office Supply
+2025-01-16,E010,Amazon,Training course,214.89,Miscellaneous
+2024-04-20,E005,Delta Airlines,Morning latte,92.25,Beverages
+2024-10-16,E007,Office Depot,Overnight stay,200.22,Accommodation
+2024-12-14,E001,Marriott,Hotel stay for business trip,5.01,Accommodation
+2025-07-01,E001,Amazon,Software subscription,90.94,Miscellaneous
+2025-02-25,E004,Uber,Coffee meeting with client,365.08,Beverages
+2025-03-08,E005,Office Depot,Misc expense,204.31,Miscellaneous
+2024-03-30,E009,Delta Airlines,Coffee meeting with client,426.34,Beverages
+2025-01-03,E009,Amazon,Dinner meeting,242.25,Food
+2024-01-28,E006,Uber,Train ticket,179.94,Travel
+2024-11-03,E003,Starbucks,Office supplies: printer paper,96.23,Office Supply
+2025-01-11,E007,Office Depot,Misc expense,84.53,Miscellaneous
+2024-01-22,E001,Office Depot,Dinner meeting,128.78,Food
+2024-09-07,E007,McDonalds,Training course,329.76,Miscellaneous
+2024-12-07,E004,Amazon,Hotel stay for business trip,231.64,Accommodation
+2025-01-30,E010,Starbucks,Taxi from airport to hotel,130.01,Travel
+2024-04-12,E003,Starbucks,Overnight stay,471.65,Accommodation
+2024-08-18,E008,Uber,Training course,475.67,Miscellaneous
+2024-12-23,E001,Uber,Flight to conference,488.46,Travel
+2025-05-31,E003,McDonalds,Train ticket,148.3,Travel
+2025-07-06,E003,Starbucks,Computer accessories,370.48,Office Supply
+2025-07-20,E005,McDonalds,Overnight stay,29.07,Accommodation
+2024-09-27,E001,Starbucks,Morning latte,438.66,Beverages
+2025-04-10,E008,Delta Airlines,Pens and notebooks,329.97,Office Supply
+2024-07-27,E006,Marriott,Misc expense,471.14,Miscellaneous
+2024-08-21,E008,Starbucks,Train ticket,100.23,Travel
+2025-04-14,E010,McDonalds,Software subscription,198.89,Miscellaneous
+2024-11-18,E003,Delta Airlines,Client dinner,201.55,Food
+2024-02-14,E006,Starbucks,Dinner meeting,155.18,Food
+2025-01-27,E006,Delta Airlines,Lunch with team,417.12,Food
+2025-08-06,E005,McDonalds,Hotel stay for business trip,237.02,Accommodation
+2024-08-03,E005,Amazon,Misc expense,59.48,Miscellaneous
+2024-01-22,E009,Marriott,Hotel stay for business trip,321.42,Accommodation
+2025-07-02,E005,Delta Airlines,Lunch with team,95.35,Food
+2024-10-26,E002,Amazon,Train ticket,485.41,Travel
+2024-12-27,E008,Amazon,Computer accessories,78.46,Office Supply
+2024-09-12,E005,Amazon,Dinner meeting,291.6,Food
+2024-12-23,E006,McDonalds,Misc expense,156.97,Miscellaneous
+2024-09-20,E006,Uber,Team coffee break,465.22,Beverages
+2025-02-27,E008,Delta Airlines,Flight to conference,59.72,Travel
+2025-04-19,E007,McDonalds,Misc expense,211.59,Miscellaneous
+2024-09-13,E006,McDonalds,Hotel stay for business trip,467.28,Accommodation
+2025-05-25,E004,Uber,Pens and notebooks,308.1,Office Supply
+2025-06-18,E010,Marriott,Software subscription,380.4,Miscellaneous
+2024-11-12,E008,Marriott,Pens and notebooks,195.44,Office Supply
+2024-12-09,E001,Delta Airlines,Lunch with team,481.14,Food
+2025-02-18,E010,Marriott,Client dinner,8.56,Food
+2025-03-06,E004,Marriott,Taxi from airport to hotel,341.41,Travel
+2025-07-25,E005,Starbucks,Train ticket,376.49,Travel
+2024-11-28,E003,Uber,Training course,415.8,Miscellaneous
+2025-05-15,E008,Uber,Overnight stay,63.49,Accommodation
+2024-12-08,E009,Office Depot,Dinner meeting,494.63,Food
+2024-04-30,E010,Amazon,Computer accessories,423.22,Office Supply
+2024-03-31,E001,Marriott,Hotel stay for business trip,185.99,Accommodation
+2025-04-28,E005,Amazon,Lunch with team,434.95,Food
+2024-07-13,E007,Delta Airlines,Morning latte,454.39,Beverages
+2024-02-19,E008,Starbucks,Client dinner,349.85,Food
+2025-06-22,E010,Amazon,Train ticket,39.42,Travel
+2024-05-29,E007,Delta Airlines,Client dinner,296.29,Food
+2025-05-03,E005,McDonalds,Office supplies: printer paper,33.0,Office Supply
+2025-07-22,E002,Uber,Computer accessories,270.06,Office Supply
+2024-11-28,E001,Starbucks,Dinner meeting,328.27,Food
+2025-08-02,E010,Starbucks,Team coffee break,324.04,Beverages
+2024-11-19,E002,Starbucks,Overnight stay,387.4,Accommodation
+2024-08-26,E002,Office Depot,Office supplies: printer paper,45.96,Office Supply
+2025-03-25,E002,Amazon,Hotel stay for business trip,170.16,Accommodation
+2025-04-11,E009,Office Depot,Client dinner,149.02,Food
+2025-06-07,E004,Delta Airlines,Misc expense,459.12,Miscellaneous
+2024-08-06,E009,Amazon,Overnight stay,96.42,Accommodation
+2024-11-23,E009,Amazon,Hotel stay for business trip,175.64,Accommodation
+2025-08-07,E007,Uber,Dinner meeting,372.76,Food
+2025-08-11,E004,Marriott,Taxi from airport to hotel,151.02,Travel
+2025-03-28,E010,McDonalds,Conference hotel,175.08,Accommodation
+2025-01-31,E001,Office Depot,Computer accessories,163.09,Office Supply
+2024-11-26,E008,Starbucks,Dinner meeting,130.27,Food
+2025-07-08,E001,Uber,Client dinner,310.49,Food
+2024-04-04,E009,McDonalds,Client dinner,471.0,Food
+2024-06-13,E002,Delta Airlines,Morning latte,1424.014004273202,Beverages
+2025-07-20,E010,Starbucks,Overnight stay,449.9,Accommodation
+2025-08-02,E005,Starbucks,Pens and notebooks,36.93,Office Supply
+2024-11-13,E010,Office Depot,Train ticket,482.34,Travel
+2024-08-16,E008,McDonalds,Conference hotel,421.18,Accommodation
+2024-05-30,E007,Uber,Morning latte,453.98,Beverages
+2025-06-13,E002,McDonalds,Misc expense,442.96,Miscellaneous
+2024-03-26,E003,Uber,Computer accessories,28.71,Office Supply
+2025-01-13,E002,Delta Airlines,Lunch with team,306.17,Food
+2025-05-22,E010,Uber,Conference hotel,355.14,Accommodation
+2024-08-09,E001,Uber,Flight to conference,41.62934217229966,Travel
+2024-07-31,E009,Office Depot,Computer accessories,194.54,Office Supply
+2025-01-04,E009,Delta Airlines,Coffee meeting with client,246.91,Beverages
+2025-05-12,E003,Uber,Hotel stay for business trip,292.72,Accommodation
+2024-12-03,E008,Amazon,Dinner meeting,492.02,Food
+2025-04-29,E009,Starbucks,Training course,409.01,Miscellaneous
+2024-05-08,E006,McDonalds,Taxi from airport to hotel,404.19,Travel
+2024-09-29,E010,Starbucks,Client dinner,254.12,Food
+2024-08-17,E004,Starbucks,Office supplies: printer paper,55.04,Office Supply
+2024-07-30,E007,McDonalds,Dinner meeting,59.71,Food
+2024-04-21,E007,McDonalds,Dinner meeting,149.35,Food
+2025-01-04,E006,Marriott,Team coffee break,116.95,Beverages
+2024-11-28,E010,Office Depot,Office supplies: printer paper,206.68,Office Supply
+2025-02-23,E009,Delta Airlines,Overnight stay,239.4,Accommodation
+2025-03-30,E002,Marriott,Office supplies: printer paper,424.06,Office Supply
+2024-01-27,E002,Office Depot,Flight to conference,373.77,Travel
+2025-03-23,E006,Amazon,Client dinner,309.39,Food
+2025-07-07,E006,Delta Airlines,Morning latte,159.23,Beverages
+2024-10-23,E002,Office Depot,Office supplies: printer paper,420.5360816510636,Office Supply
+2025-06-04,E004,Office Depot,Pens and notebooks,155.84,Office Supply
+2025-01-11,E004,Uber,Office supplies: printer paper,689.0058754581746,Office Supply
+2025-05-03,E002,Delta Airlines,Office supplies: printer paper,277.17,Office Supply
+2024-07-17,E007,Delta Airlines,Misc expense,340.03,Miscellaneous
+2025-04-12,E003,Delta Airlines,Overnight stay,468.44,Accommodation
+2025-04-23,E007,McDonalds,Lunch with team,364.26,Food
+2024-07-16,E006,Uber,Misc expense,213.73,Miscellaneous
+2024-12-04,E002,Amazon,Overnight stay,346.04,Accommodation
+2024-05-30,E005,Marriott,Computer accessories,266.61,Office Supply
+2024-04-06,E002,Uber,Software subscription,265.87,Miscellaneous
+2024-07-15,E007,Amazon,Coffee meeting with client,304.56,Beverages
+2024-01-04,E005,Office Depot,Misc expense,379.85,Miscellaneous
+2025-06-26,E005,McDonalds,Conference hotel,309.23,Accommodation
+2025-04-10,E003,Amazon,Office supplies: printer paper,334.82,Office Supply
+2025-04-03,E002,Office Depot,Taxi from airport to hotel,74.04,Travel
+2024-08-11,E001,Delta Airlines,Software subscription,116.21,Miscellaneous
+2024-07-22,E006,McDonalds,Overnight stay,229.69,Accommodation
+2024-12-18,E005,Marriott,Software subscription,396.97,Miscellaneous
+2024-09-12,E008,Amazon,Team coffee break,117.52,Beverages
+2025-06-19,E007,Uber,Misc expense,220.53,Miscellaneous
+2024-10-19,E005,Uber,Client dinner,224.98,Food
+2024-12-15,E006,Starbucks,Morning latte,2332.47256466233,Beverages
+2025-03-23,E006,Uber,Pens and notebooks,163.01,Office Supply
+2024-12-10,E006,Uber,Overnight stay,313.06,Accommodation
+2024-05-06,E001,Office Depot,Pens and notebooks,339.94,Office Supply
+2025-03-23,E002,Marriott,Flight to conference,343.13,Travel
+2025-06-26,E007,Marriott,Dinner meeting,17.0,Food
+2025-07-03,E009,Marriott,Team coffee break,273.74,Beverages
+2024-08-10,E004,Marriott,Taxi from airport to hotel,373.31,Travel
+2024-12-05,E009,Delta Airlines,Client dinner,120.37,Food
+2025-07-09,E003,Office Depot,Coffee meeting with client,111.83,Beverages
+2025-03-29,E009,Marriott,Client dinner,249.02,Food
+2025-05-28,E010,McDonalds,Hotel stay for business trip,432.98,Accommodation
+2025-04-20,E007,Starbucks,Morning latte,9.16,Beverages
+2024-10-03,E010,Office Depot,Client dinner,336.07,Food
+2024-11-15,E006,Office Depot,Conference hotel,374.92,Accommodation
+2024-12-03,E006,Office Depot,Flight to conference,41.02,Travel
+2024-04-08,E007,McDonalds,Coffee meeting with client,395.97,Beverages
+2024-07-29,E005,Delta Airlines,Training course,193.96,Miscellaneous
+2025-07-04,E008,Starbucks,Coffee meeting with client,200.79,Beverages
+2025-08-21,E009,Office Depot,Coffee meeting with client,349.52,Beverages
+2025-02-07,E009,Office Depot,Taxi from airport to hotel,221.88,Travel
+2025-07-09,E007,Starbucks,Morning latte,487.65,Beverages
+2025-05-12,E007,Marriott,Software subscription,11.7,Miscellaneous
+2024-01-24,E003,Uber,Hotel stay for business trip,311.06,Accommodation
+2025-01-11,E009,Office Depot,Misc expense,203.98,Miscellaneous
+2024-02-11,E008,Starbucks,Flight to conference,409.09,Travel
+2024-04-08,E001,Starbucks,Morning latte,260.1,Beverages
+2024-09-03,E007,Amazon,Software subscription,472.02,Miscellaneous
+2024-12-11,E006,Amazon,Overnight stay,446.7,Accommodation
+2025-01-27,E010,Delta Airlines,Taxi from airport to hotel,130.19,Travel
+2024-07-13,E009,Starbucks,Conference hotel,293.3,Accommodation
+2025-06-09,E009,Uber,Train ticket,151.36,Travel
+2025-03-06,E003,Office Depot,Conference hotel,283.19,Accommodation
+2025-03-01,E006,Uber,Client dinner,77.5,Food
+2025-05-27,E006,Amazon,Hotel stay for business trip,156.1,Accommodation
+2024-05-05,E008,McDonalds,Overnight stay,270.94,Accommodation
+2024-09-14,E005,McDonalds,Computer accessories,105.92,Office Supply
+2024-05-15,E008,Marriott,Flight to conference,188.08,Travel
+2024-12-09,E010,Uber,Overnight stay,392.08,Accommodation
+2024-10-17,E005,McDonalds,Client dinner,31.61,Food
+2024-01-28,E008,Delta Airlines,Office supplies: printer paper,390.98,Office Supply
+2025-08-22,E002,Starbucks,Software subscription,386.76,Miscellaneous
+2025-06-07,E009,Marriott,Lunch with team,295.38,Food
+2025-05-08,E003,Marriott,Computer accessories,338.5,Office Supply
+2025-01-18,E005,Starbucks,Dinner meeting,436.5,Food
+2025-05-29,E004,Uber,Pens and notebooks,81.13,Office Supply
+2024-04-11,E003,Amazon,Computer accessories,351.73,Office Supply
+2024-08-09,E004,Amazon,Lunch with team,204.3,Food
+2025-01-10,E007,McDonalds,Client dinner,416.25,Food
+2024-07-07,E001,Delta Airlines,Dinner meeting,321.89,Food
+2025-02-09,E010,Amazon,Morning latte,38.89,Beverages
+2024-09-20,E009,Amazon,Coffee meeting with client,44.07,Beverages
+2025-06-10,E005,Delta Airlines,Taxi from airport to hotel,97.93,Travel
+2024-10-09,E001,Office Depot,Coffee meeting with client,458.73,Beverages
+2024-04-26,E003,Uber,Coffee meeting with client,272.21,Beverages
+2024-07-08,E008,Marriott,Dinner meeting,126.42,Food
+2025-02-03,E004,Delta Airlines,Misc expense,491.41,Miscellaneous
+2024-03-20,E006,Marriott,Morning latte,163.98,Beverages
+2025-05-17,E005,Starbucks,Client dinner,107.67,Food
+2024-12-13,E001,Marriott,Misc expense,465.23,Miscellaneous
+2025-05-24,E006,Starbucks,Dinner meeting,150.26,Food
+2024-05-21,E002,Delta Airlines,Misc expense,329.67,Miscellaneous
+2024-05-06,E009,Amazon,Morning latte,99.16,Beverages
+2025-06-14,E008,Amazon,Pens and notebooks,343.14,Office Supply
+2025-08-09,E005,Delta Airlines,Pens and notebooks,304.05,Office Supply
+2024-03-11,E004,Starbucks,Flight to conference,19.38,Travel
+2024-06-23,E002,Marriott,Misc expense,376.74,Miscellaneous
+2024-11-11,E004,McDonalds,Overnight stay,468.23,Accommodation
+2025-06-04,E003,Office Depot,Training course,60.05,Miscellaneous
+2024-03-08,E003,Delta Airlines,Team coffee break,11.43,Beverages
+2025-05-17,E009,Office Depot,Conference hotel,410.15,Accommodation
+2024-08-13,E006,McDonalds,Training course,484.03,Miscellaneous
+2024-10-14,E002,Amazon,Office supplies: printer paper,219.79,Office Supply
+2025-06-09,E006,Marriott,Taxi from airport to hotel,40.15,Travel
+2025-03-27,E010,Uber,Flight to conference,429.3,Travel
+2024-07-28,E003,Marriott,Flight to conference,314.82,Travel
+2024-02-22,E010,McDonalds,Computer accessories,297.6,Office Supply
+2024-05-16,E001,Uber,Client dinner,305.61,Food
+2024-08-15,E009,Delta Airlines,Hotel stay for business trip,315.33,Accommodation
+2025-03-03,E010,Delta Airlines,Pens and notebooks,486.13,Office Supply
+2024-03-15,E004,Uber,Overnight stay,2021.8517069323066,Accommodation
+2024-09-27,E005,Office Depot,Train ticket,192.28,Travel
+2024-03-17,E005,Marriott,Morning latte,400.52,Beverages
+2025-05-04,E005,Starbucks,Conference hotel,217.02,Accommodation
+2024-07-16,E010,McDonalds,Team coffee break,125.57,Beverages
+2024-04-01,E008,McDonalds,Software subscription,242.95,Miscellaneous
+2025-03-19,E006,Office Depot,Overnight stay,179.18,Accommodation
+2025-05-04,E004,McDonalds,Taxi from airport to hotel,370.96,Travel
+2025-07-27,E006,Delta Airlines,Morning latte,37.38,Beverages
+2024-02-23,E010,Starbucks,Misc expense,109.99,Miscellaneous
+2024-10-22,E006,Office Depot,Misc expense,1394.1435048473509,Miscellaneous
+2024-09-25,E001,Amazon,Conference hotel,24.28,Accommodation
+2024-04-28,E009,Uber,Overnight stay,224.01,Accommodation
+2024-04-24,E008,McDonalds,Team coffee break,4449.343518849907,Beverages
+2025-06-10,E005,McDonalds,Misc expense,195.18,Miscellaneous
+2024-08-04,E009,Office Depot,Pens and notebooks,87.04,Office Supply
+2025-06-02,E007,McDonalds,Taxi from airport to hotel,416.16,Travel
+2025-03-18,E004,McDonalds,Client dinner,344.93,Food
+2025-06-03,E008,Starbucks,Office supplies: printer paper,117.92,Office Supply
+2025-06-23,E007,Uber,Morning latte,229.61,Beverages
+2024-09-04,E007,Amazon,Software subscription,63.08,Miscellaneous
+2024-02-07,E004,Amazon,Conference hotel,203.38,Accommodation
+2024-02-01,E002,Marriott,Dinner meeting,253.96,Food
+2024-10-22,E007,Starbucks,Coffee meeting with client,98.73,Beverages
+2024-07-28,E004,Marriott,Overnight stay,61.13,Accommodation
+2025-07-17,E004,McDonalds,Computer accessories,8.86,Office Supply
+2025-02-03,E006,Delta Airlines,Team coffee break,484.02,Beverages
+2024-01-17,E005,Office Depot,Coffee meeting with client,294.11,Beverages
+2025-01-03,E004,McDonalds,Flight to conference,338.51,Travel
+2024-03-16,E001,McDonalds,Client dinner,156.21,Food
+2025-08-08,E009,Delta Airlines,Taxi from airport to hotel,253.54,Travel
+2025-08-11,E001,Uber,Pens and notebooks,482.7,Office Supply
+2024-05-21,E002,Starbucks,Conference hotel,351.85,Accommodation
+2024-11-21,E003,Amazon,Flight to conference,277.54,Travel
+2025-05-18,E005,Marriott,Train ticket,237.28,Travel
+2024-07-15,E010,Starbucks,Software subscription,66.04,Miscellaneous
+2024-01-01,E002,Amazon,Morning latte,260.0,Beverages
+2024-03-23,E006,Starbucks,Train ticket,188.17,Travel
+2024-07-23,E002,Amazon,Overnight stay,455.13,Accommodation
+2025-01-07,E008,Office Depot,Training course,404.33,Miscellaneous
+2025-03-09,E007,Starbucks,Morning latte,395.14,Beverages
+2024-10-31,E002,Office Depot,Computer accessories,467.28,Office Supply
+2024-03-23,E010,Uber,Team coffee break,292.86,Beverages
+2024-03-20,E002,Starbucks,Train ticket,81.69,Travel
+2025-06-01,E010,Uber,Misc expense,3754.76580462984,Miscellaneous
+2024-11-30,E004,Marriott,Misc expense,71.17,Miscellaneous
+2024-02-16,E008,Amazon,Pens and notebooks,394.98,Office Supply
+2024-04-26,E007,Delta Airlines,Dinner meeting,197.9,Food
+2024-08-31,E010,Starbucks,Taxi from airport to hotel,286.36,Travel
+2024-07-07,E007,Marriott,Team coffee break,347.31,Beverages
+2024-02-25,E007,Delta Airlines,Overnight stay,217.6,Accommodation
+2025-05-04,E005,Amazon,Misc expense,182.53923808992045,Miscellaneous
+2024-05-02,E006,Amazon,Dinner meeting,141.66,Food
+2024-04-18,E009,Marriott,Flight to conference,183.22,Travel
+2025-03-04,E007,Amazon,Taxi from airport to hotel,475.61,Travel
+2024-04-13,E003,Delta Airlines,Taxi from airport to hotel,100.14,Travel
+2025-03-06,E003,Marriott,Team coffee break,160.12,Beverages
+2025-01-28,E001,Starbucks,Taxi from airport to hotel,375.38,Travel
+2025-02-01,E006,Starbucks,Lunch with team,39.78,Food
+2024-09-03,E009,Marriott,Office supplies: printer paper,383.09,Office Supply
+2025-02-03,E005,Amazon,Morning latte,295.97,Beverages
+2024-03-11,E008,McDonalds,Software subscription,444.16,Miscellaneous
+2025-02-26,E008,Amazon,Train ticket,132.82,Travel
+2025-06-15,E003,Starbucks,Client dinner,75.72,Food
+2024-07-07,E005,Uber,Overnight stay,422.56,Accommodation
+2024-08-04,E001,Office Depot,Dinner meeting,443.98,Food
+2024-08-03,E002,Starbucks,Team coffee break,220.52,Beverages
+2024-11-04,E004,Delta Airlines,Train ticket,313.6,Travel
+2024-08-14,E007,Amazon,Computer accessories,378.07,Office Supply
+2025-01-16,E008,Uber,Conference hotel,429.85,Accommodation
+2024-04-02,E009,McDonalds,Client dinner,93.82,Food
+2025-02-28,E004,McDonalds,Train ticket,74.83,Travel
+2024-12-30,E008,Office Depot,Client dinner,419.19,Food
+2024-04-01,E009,Delta Airlines,Taxi from airport to hotel,185.51,Travel
+2024-04-28,E001,Office Depot,Conference hotel,277.25,Accommodation
+2025-02-03,E003,Delta Airlines,Overnight stay,151.62,Accommodation
+2024-03-15,E010,Amazon,Morning latte,4230.995865695564,Beverages
+2025-03-10,E002,Uber,Client dinner,376.18,Food
+2024-11-22,E001,Office Depot,Coffee meeting with client,319.88,Beverages
+2024-10-06,E009,Office Depot,Coffee meeting with client,325.26,Beverages
+2024-02-09,E004,Marriott,Morning latte,453.53,Beverages
+2024-12-31,E009,Marriott,Train ticket,104.86,Travel
+2025-01-02,E002,Amazon,Conference hotel,425.49,Accommodation
+2024-02-20,E002,Office Depot,Software subscription,140.48,Miscellaneous
+2025-05-14,E007,McDonalds,Train ticket,188.67,Travel
+2024-05-15,E005,Amazon,Taxi from airport to hotel,3151.423232086614,Travel
+2024-07-01,E009,Office Depot,Coffee meeting with client,259.31,Beverages
+2024-05-29,E009,Marriott,Computer accessories,192.92,Office Supply
+2024-06-28,E004,Marriott,Train ticket,17.92,Travel
+2025-02-02,E003,Office Depot,Overnight stay,236.6,Accommodation
+2024-07-24,E008,Starbucks,Training course,1671.4641273194711,Miscellaneous
+2025-05-17,E008,Uber,Overnight stay,209.0,Accommodation
+2025-07-05,E009,Starbucks,Training course,425.47,Miscellaneous
+2025-07-03,E008,Delta Airlines,Client dinner,440.34,Food
+2025-05-19,E002,Marriott,Morning latte,289.78,Beverages
+2024-02-23,E006,Amazon,Train ticket,62.37,Travel
+2024-02-22,E003,McDonalds,Lunch with team,238.86,Food
+2025-06-15,E002,Uber,Misc expense,349.67,Miscellaneous
+2024-12-31,E009,Office Depot,Software subscription,160.34,Miscellaneous
+2025-02-18,E007,Uber,Coffee meeting with client,236.24,Beverages
+2024-09-17,E008,Marriott,Dinner meeting,3429.010448920067,Food
+2025-07-01,E006,Marriott,Coffee meeting with client,66.49,Beverages
+2024-10-12,E006,Amazon,Hotel stay for business trip,314.46,Accommodation
+2024-04-27,E010,McDonalds,Lunch with team,355.96,Food
+2025-04-25,E007,Marriott,Coffee meeting with client,93.35,Beverages
+2025-01-07,E003,Marriott,Misc expense,241.15,Miscellaneous
+2024-08-07,E008,McDonalds,Training course,187.64,Miscellaneous
+2024-07-12,E003,Amazon,Taxi from airport to hotel,162.26,Travel
+2024-07-13,E004,Delta Airlines,Taxi from airport to hotel,79.8,Travel
+2024-06-28,E008,Marriott,Client dinner,454.89,Food
+2025-02-16,E008,Marriott,Lunch with team,447.17,Food
+2024-09-09,E003,Uber,Taxi from airport to hotel,4156.809721383053,Travel
+2025-03-23,E004,Delta Airlines,Client dinner,200.11,Food
+2025-01-24,E005,Marriott,Conference hotel,34.92,Accommodation
+2024-03-22,E006,McDonalds,Team coffee break,474.7,Beverages
+2024-11-07,E009,Amazon,Training course,163.7,Miscellaneous
+2025-06-02,E002,McDonalds,Team coffee break,128.37,Beverages
+2025-08-05,E005,Starbucks,Dinner meeting,366.69,Food
+2024-06-15,E002,Uber,Client dinner,260.73,Food
+2024-12-07,E008,Delta Airlines,Pens and notebooks,239.76,Office Supply
+2024-10-11,E002,McDonalds,Computer accessories,411.89,Office Supply
+2024-12-14,E002,Starbucks,Taxi from airport to hotel,489.09,Travel
+2024-09-14,E006,Marriott,Computer accessories,120.36,Office Supply
+2024-02-14,E004,McDonalds,Dinner meeting,421.2,Food
+2025-04-22,E008,Marriott,Conference hotel,214.13,Accommodation
+2024-02-20,E005,Uber,Taxi from airport to hotel,34.56,Travel
+2024-02-25,E005,Amazon,Software subscription,73.65,Miscellaneous
+2024-07-05,E003,McDonalds,Conference hotel,27.8,Accommodation
+2024-11-23,E005,Amazon,Dinner meeting,49.17,Food
+2025-07-21,E001,Delta Airlines,Pens and notebooks,80.91,Office Supply
+2025-06-27,E005,Marriott,Misc expense,205.4,Miscellaneous
+2025-03-16,E003,Marriott,Training course,32.28,Miscellaneous
+2024-09-05,E006,Delta Airlines,Conference hotel,395.91,Accommodation
+2024-03-30,E004,Uber,Hotel stay for business trip,337.86,Accommodation
+2024-08-18,E006,Amazon,Training course,180.18,Miscellaneous
+2025-05-05,E007,Starbucks,Overnight stay,79.06,Accommodation
+2024-04-04,E006,Amazon,Dinner meeting,400.95,Food
+2024-11-08,E010,Uber,Training course,392.46,Miscellaneous
+2025-04-23,E006,Office Depot,Morning latte,2356.5998779215915,Beverages
+2025-02-24,E004,Starbucks,Computer accessories,130.88,Office Supply
+2025-06-21,E007,Uber,Misc expense,447.11,Miscellaneous
+2025-07-20,E009,Delta Airlines,Team coffee break,304.28,Beverages
+2024-04-28,E004,Amazon,Computer accessories,176.56,Office Supply
+2025-01-25,E004,Office Depot,Client dinner,403.48,Food
+2025-01-12,E009,Uber,Computer accessories,201.13,Office Supply
+2024-02-16,E002,Delta Airlines,Coffee meeting with client,177.61,Beverages
+2025-07-25,E005,Starbucks,Computer accessories,19.75,Office Supply
+2024-04-17,E003,Office Depot,Overnight stay,424.82,Accommodation
+2025-02-23,E006,McDonalds,Office supplies: printer paper,318.4,Office Supply
+2025-04-05,E002,Uber,Team coffee break,473.67,Beverages
+2025-08-16,E006,Marriott,Conference hotel,472.18,Accommodation
+2025-06-17,E008,Marriott,Hotel stay for business trip,65.33,Accommodation
+2024-01-24,E001,Uber,Client dinner,178.48,Food
+2024-06-13,E010,Delta Airlines,Taxi from airport to hotel,17.28,Travel
+2025-08-14,E007,Amazon,Lunch with team,341.25,Food
+2025-03-14,E005,Amazon,Software subscription,121.64,Miscellaneous
+2024-08-02,E001,Starbucks,Taxi from airport to hotel,287.49,Travel
+2024-10-16,E001,Marriott,Dinner meeting,427.8,Food
+2024-05-07,E006,Marriott,Office supplies: printer paper,21.03,Office Supply
+2024-12-27,E004,Starbucks,Flight to conference,426.05,Travel
+2025-08-14,E007,Starbucks,Hotel stay for business trip,406.66,Accommodation
+2025-05-14,E005,McDonalds,Software subscription,97.06,Miscellaneous
+2025-07-21,E003,McDonalds,Office supplies: printer paper,145.61,Office Supply
+2024-07-01,E008,Marriott,Pens and notebooks,121.55,Office Supply
+2024-08-11,E010,Delta Airlines,Training course,294.53,Miscellaneous
+2024-01-30,E002,Starbucks,Conference hotel,361.61,Accommodation
+2025-04-28,E007,Delta Airlines,Misc expense,202.88,Miscellaneous
+2025-04-17,E005,Marriott,Hotel stay for business trip,346.32,Accommodation
+2024-10-14,E007,McDonalds,Office supplies: printer paper,177.64,Office Supply
+2024-08-13,E007,McDonalds,Conference hotel,149.51,Accommodation
+2025-02-02,E008,Delta Airlines,Training course,272.0,Miscellaneous
+2025-04-13,E004,Starbucks,Client dinner,252.24,Food
+2025-01-01,E005,McDonalds,Conference hotel,447.37,Accommodation
+2024-12-24,E002,Starbucks,Conference hotel,222.77,Accommodation
+2025-01-31,E004,McDonalds,Overnight stay,284.78,Accommodation
+2024-03-24,E006,Starbucks,Morning latte,439.05,Beverages
+2024-10-28,E003,Marriott,Taxi from airport to hotel,106.64,Travel
+2024-05-19,E002,Office Depot,Flight to conference,114.7,Travel
+2024-01-16,E002,Delta Airlines,Taxi from airport to hotel,16.58,Travel
+2025-04-17,E009,Starbucks,Training course,3341.1644250126624,Miscellaneous
+2025-03-06,E004,Starbucks,Team coffee break,392.4,Beverages
+2024-06-07,E004,Amazon,Misc expense,481.61,Miscellaneous
+2024-08-09,E006,McDonalds,Train ticket,82.96,Travel
+2024-06-14,E006,Starbucks,Software subscription,727.8707393991541,Miscellaneous
+2024-01-18,E001,Amazon,Pens and notebooks,460.7,Office Supply
+2024-06-17,E009,McDonalds,Computer accessories,141.62,Office Supply
+2024-01-12,E010,Starbucks,Overnight stay,274.64,Accommodation
+2024-10-29,E004,Office Depot,Dinner meeting,471.44,Food
+2025-03-07,E006,Uber,Hotel stay for business trip,270.19,Accommodation
+2024-01-14,E007,Uber,Overnight stay,443.19,Accommodation
+2024-09-25,E006,Delta Airlines,Misc expense,396.54,Miscellaneous
+2024-02-03,E008,Delta Airlines,Dinner meeting,202.14,Food
+2025-02-02,E004,Starbucks,Misc expense,365.64,Miscellaneous
+2025-08-20,E004,Delta Airlines,Hotel stay for business trip,87.38,Accommodation
+2024-04-16,E001,Amazon,Misc expense,157.87,Miscellaneous
+2025-07-24,E005,Marriott,Taxi from airport to hotel,202.89,Travel
+2024-11-07,E007,Uber,Flight to conference,289.47,Travel
+2024-03-30,E009,Starbucks,Team coffee break,42.27,Beverages
+2025-03-01,E009,Delta Airlines,Train ticket,357.36,Travel
+2025-02-14,E001,Amazon,Misc expense,848.7052715535872,Miscellaneous
+2025-04-26,E010,Uber,Flight to conference,2965.8333660351527,Travel
+2025-07-02,E009,Uber,Hotel stay for business trip,170.81,Accommodation
+2024-01-16,E005,Uber,Office supplies: printer paper,70.41,Office Supply
+2024-07-18,E002,Office Depot,Pens and notebooks,36.48,Office Supply
+2024-07-20,E009,Starbucks,Taxi from airport to hotel,320.47,Travel
+2024-06-08,E001,Amazon,Computer accessories,338.4,Office Supply
+2024-03-27,E006,Office Depot,Overnight stay,229.84,Accommodation
+2024-02-16,E010,Uber,Dinner meeting,256.4,Food
+2025-03-25,E007,Delta Airlines,Misc expense,247.49,Miscellaneous
+2025-03-17,E002,Marriott,Overnight stay,301.71,Accommodation
+2024-06-12,E005,Office Depot,Computer accessories,72.51,Office Supply
+2024-05-03,E002,McDonalds,Taxi from airport to hotel,195.68,Travel
+2025-01-31,E005,Marriott,Training course,475.94,Miscellaneous
+2025-03-24,E001,Uber,Conference hotel,152.34,Accommodation
+2025-01-28,E002,Uber,Overnight stay,116.51,Accommodation
+2025-04-25,E007,Uber,Dinner meeting,302.41,Food
+2025-05-02,E004,Amazon,Dinner meeting,432.67,Food
+2025-02-15,E002,McDonalds,Misc expense,70.16,Miscellaneous
+2025-01-16,E009,Uber,Computer accessories,478.36,Office Supply
+2024-04-27,E007,Uber,Training course,203.93,Miscellaneous
+2024-12-10,E003,Delta Airlines,Train ticket,22.5,Travel
+2024-10-31,E004,Starbucks,Coffee meeting with client,334.14,Beverages
+2024-08-25,E003,McDonalds,Coffee meeting with client,336.94,Beverages
+2025-02-19,E002,Starbucks,Office supplies: printer paper,105.74,Office Supply
+2025-01-26,E008,Office Depot,Flight to conference,99.83,Travel
+2025-03-24,E002,Marriott,Pens and notebooks,445.0,Office Supply
+2025-08-02,E010,Starbucks,Pens and notebooks,421.98,Office Supply
+2025-05-25,E004,Starbucks,Taxi from airport to hotel,494.79,Travel
+2025-03-30,E008,Starbucks,Office supplies: printer paper,175.62,Office Supply
+2024-11-05,E009,Marriott,Dinner meeting,318.36,Food
+2025-04-16,E009,Marriott,Dinner meeting,119.67,Food
+2025-07-04,E007,Amazon,Misc expense,477.08,Miscellaneous
+2024-12-27,E005,Delta Airlines,Team coffee break,200.75,Beverages
+2025-03-23,E005,Starbucks,Hotel stay for business trip,246.25,Accommodation
+2025-04-29,E010,Delta Airlines,Misc expense,72.74,Miscellaneous
+2025-06-12,E004,Delta Airlines,Train ticket,99.12,Travel
+2024-01-23,E001,Marriott,Training course,339.4,Miscellaneous
+2024-10-30,E002,Uber,Client dinner,159.01,Food
+2024-05-02,E002,Starbucks,Lunch with team,72.72,Food
+2024-06-06,E002,Starbucks,Conference hotel,326.4,Accommodation
+2024-12-23,E004,Delta Airlines,Lunch with team,107.29,Food
+2025-03-12,E010,McDonalds,Train ticket,413.11,Travel
+2025-02-21,E008,Office Depot,Overnight stay,385.92,Accommodation
+2024-09-28,E010,Delta Airlines,Coffee meeting with client,391.76,Beverages
+2025-08-09,E004,McDonalds,Training course,236.7,Miscellaneous
+2025-03-30,E007,Delta Airlines,Morning latte,9.42,Beverages
+2024-09-23,E008,Amazon,Training course,132.88,Miscellaneous
+2024-06-18,E006,Uber,Office supplies: printer paper,295.16,Office Supply
+2024-02-17,E001,Amazon,Train ticket,357.04,Travel
+2024-06-29,E005,McDonalds,Office supplies: printer paper,393.12,Office Supply
+2024-07-04,E005,Marriott,Conference hotel,379.52,Accommodation
+2024-08-04,E009,Office Depot,Conference hotel,347.81,Accommodation
+2024-12-31,E004,Uber,Pens and notebooks,232.13,Office Supply
+2025-01-14,E008,Marriott,Morning latte,24.17,Beverages
+2024-04-10,E007,Uber,Pens and notebooks,142.24,Office Supply
+2025-04-12,E009,Amazon,Taxi from airport to hotel,74.85,Travel
+2024-06-12,E006,McDonalds,Team coffee break,483.01,Beverages
+2024-01-20,E008,Uber,Training course,277.49,Miscellaneous
+2024-02-19,E003,Starbucks,Hotel stay for business trip,4500.162309026778,Accommodation
+2025-03-29,E006,Uber,Coffee meeting with client,258.59,Beverages
+2025-02-26,E003,Starbucks,Taxi from airport to hotel,195.59,Travel
+2025-02-17,E007,Marriott,Misc expense,277.05,Miscellaneous
+2025-06-11,E010,McDonalds,Flight to conference,166.9,Travel
+2024-11-02,E003,Delta Airlines,Pens and notebooks,343.89,Office Supply
+2024-11-21,E006,McDonalds,Office supplies: printer paper,490.6,Office Supply
+2025-02-14,E004,Amazon,Dinner meeting,263.5,Food
+2025-08-18,E008,Starbucks,Dinner meeting,69.34,Food
+2024-09-10,E001,Marriott,Pens and notebooks,403.83,Office Supply
+2024-12-17,E010,Starbucks,Morning latte,227.14,Beverages
+2025-05-26,E004,Delta Airlines,Conference hotel,109.97,Accommodation
+2024-06-20,E004,Uber,Coffee meeting with client,389.93,Beverages
+2025-05-21,E003,Amazon,Office supplies: printer paper,311.03,Office Supply
+2025-03-05,E006,McDonalds,Taxi from airport to hotel,428.28,Travel
+2024-10-21,E009,Uber,Hotel stay for business trip,389.05,Accommodation
+2024-05-08,E003,McDonalds,Dinner meeting,160.35,Food
+2024-04-16,E006,McDonalds,Conference hotel,492.73,Accommodation
+2024-07-26,E008,Office Depot,Conference hotel,426.83,Accommodation
+2024-09-23,E002,Uber,Taxi from airport to hotel,438.23,Travel
+2025-05-12,E005,Delta Airlines,Dinner meeting,10.28,Food
+2024-06-18,E004,Amazon,Train ticket,122.78,Travel
+2025-05-20,E001,Starbucks,Hotel stay for business trip,407.69,Accommodation
+2025-07-25,E004,Starbucks,Lunch with team,105.84,Food
+2024-11-07,E009,Starbucks,Overnight stay,241.9,Accommodation
+2025-03-15,E005,Office Depot,Flight to conference,246.82,Travel
+2025-03-24,E010,Office Depot,Office supplies: printer paper,222.93,Office Supply
+2024-06-09,E010,Amazon,Overnight stay,312.67,Accommodation
+2024-04-19,E008,Office Depot,Pens and notebooks,239.22,Office Supply
+2024-01-20,E005,Uber,Taxi from airport to hotel,118.87,Travel
+2025-07-02,E010,Marriott,Overnight stay,166.27,Accommodation
+2024-05-02,E006,Starbucks,Hotel stay for business trip,487.9,Accommodation
+2024-10-07,E007,Uber,Conference hotel,356.44,Accommodation
+2025-05-15,E009,Uber,Computer accessories,831.6725579688131,Office Supply
+2024-08-05,E008,McDonalds,Coffee meeting with client,57.12,Beverages
+2025-05-22,E001,Uber,Flight to conference,76.38,Travel
+2024-05-13,E005,McDonalds,Team coffee break,2067.888566847361,Beverages
+2025-01-17,E002,Delta Airlines,Taxi from airport to hotel,134.09,Travel
+2024-10-05,E002,Starbucks,Overnight stay,314.51,Accommodation
+2024-06-26,E006,Marriott,Conference hotel,1647.5999953984922,Accommodation
+2024-06-01,E006,Delta Airlines,Computer accessories,96.19,Office Supply
+2024-12-26,E002,Office Depot,Training course,452.04,Miscellaneous
+2025-02-11,E005,Uber,Flight to conference,256.82,Travel
+2024-06-12,E001,Starbucks,Train ticket,217.75,Travel
+2024-05-29,E002,Delta Airlines,Hotel stay for business trip,304.88,Accommodation
+2025-06-17,E009,McDonalds,Train ticket,367.92,Travel
+2024-07-08,E004,Office Depot,Train ticket,263.63,Travel
+2024-08-26,E008,McDonalds,Misc expense,230.22,Miscellaneous
+2025-03-30,E007,Starbucks,Lunch with team,63.08,Food
+2024-08-23,E003,Marriott,Team coffee break,21.05,Beverages
+2025-06-30,E010,McDonalds,Misc expense,405.84,Miscellaneous
+2024-04-10,E009,McDonalds,Train ticket,386.42,Travel
+2025-03-07,E003,McDonalds,Train ticket,382.86,Travel
+2024-11-25,E004,Starbucks,Computer accessories,427.22,Office Supply
+2024-08-23,E008,Marriott,Dinner meeting,427.44,Food
+2024-08-20,E001,Amazon,Training course,369.95,Miscellaneous
+2024-10-08,E003,Starbucks,Overnight stay,64.45,Accommodation
+2025-05-12,E004,Amazon,Coffee meeting with client,51.4,Beverages
+2024-02-28,E009,Delta Airlines,Team coffee break,474.23,Beverages
+2024-01-16,E002,Marriott,Conference hotel,162.46,Accommodation
+2025-07-29,E002,Amazon,Software subscription,290.81,Miscellaneous
+2025-05-12,E008,Office Depot,Train ticket,409.47,Travel
+2024-09-27,E010,Marriott,Flight to conference,91.51,Travel
+2024-02-25,E005,Uber,Dinner meeting,289.03,Food
+2024-07-20,E002,Delta Airlines,Conference hotel,397.42,Accommodation
+2025-08-11,E004,Starbucks,Hotel stay for business trip,74.14,Accommodation
+2025-01-25,E004,Marriott,Lunch with team,341.03,Food
+2025-03-24,E001,Marriott,Conference hotel,395.35,Accommodation
+2024-07-23,E009,Amazon,Pens and notebooks,333.46,Office Supply
+2024-06-04,E007,Marriott,Office supplies: printer paper,213.41,Office Supply
+2025-05-10,E002,Delta Airlines,Lunch with team,137.01,Food
+2024-07-20,E008,Starbucks,Lunch with team,46.02,Food
+2025-01-20,E001,Delta Airlines,Overnight stay,278.09,Accommodation
+2025-04-04,E007,Starbucks,Training course,2300.9789142200457,Miscellaneous
+2024-10-19,E003,Office Depot,Misc expense,274.83,Miscellaneous
+2025-07-06,E001,Starbucks,Conference hotel,388.95,Accommodation
+2025-02-21,E001,Delta Airlines,Computer accessories,271.49,Office Supply
+2025-06-11,E002,Marriott,Software subscription,14.71,Miscellaneous
+2025-03-27,E002,Marriott,Team coffee break,125.05,Beverages
+2024-02-06,E010,McDonalds,Office supplies: printer paper,220.01,Office Supply
+2024-12-20,E005,Delta Airlines,Flight to conference,481.11,Travel
+2025-07-15,E002,McDonalds,Flight to conference,458.05,Travel
+2024-12-07,E008,Marriott,Team coffee break,411.47,Beverages
+2024-04-12,E009,Amazon,Conference hotel,448.82,Accommodation
+2024-09-22,E007,Starbucks,Client dinner,73.76,Food
+2025-08-13,E001,Office Depot,Office supplies: printer paper,24.15,Office Supply
+2025-01-17,E009,Starbucks,Misc expense,1256.3930909286314,Miscellaneous
+2025-01-16,E005,Amazon,Coffee meeting with client,26.94,Beverages
+2024-11-01,E005,Delta Airlines,Flight to conference,245.69,Travel
+2025-04-23,E007,Marriott,Train ticket,332.37,Travel
+2024-03-13,E008,Starbucks,Pens and notebooks,319.02,Office Supply
+2024-05-23,E009,Starbucks,Overnight stay,427.31,Accommodation
+2024-09-17,E008,Amazon,Misc expense,221.91,Miscellaneous
+2025-04-02,E005,Delta Airlines,Overnight stay,388.61,Accommodation
+2025-03-14,E008,McDonalds,Computer accessories,86.08,Office Supply
+2025-03-03,E005,Marriott,Hotel stay for business trip,364.65,Accommodation
+2025-05-09,E009,Amazon,Dinner meeting,337.31,Food
+2024-10-22,E001,Amazon,Coffee meeting with client,487.25,Beverages
+2024-06-28,E002,McDonalds,Train ticket,379.31,Travel
+2024-09-20,E004,Office Depot,Train ticket,456.79,Travel
+2024-04-21,E002,Delta Airlines,Dinner meeting,85.62,Food
+2024-03-15,E009,Uber,Hotel stay for business trip,484.22,Accommodation
+2024-11-22,E001,Office Depot,Computer accessories,1391.5130917262127,Office Supply
+2024-11-30,E003,Uber,Office supplies: printer paper,378.69,Office Supply
+2025-06-19,E004,Marriott,Misc expense,450.5,Miscellaneous
+2024-10-25,E008,Amazon,Train ticket,13.74,Travel
+2024-04-13,E006,Delta Airlines,Computer accessories,473.41,Office Supply
+2024-06-03,E008,Office Depot,Dinner meeting,300.44,Food
+2024-02-22,E005,Amazon,Misc expense,195.57,Miscellaneous
+2025-03-18,E002,Marriott,Training course,408.9,Miscellaneous
+2025-01-07,E009,Starbucks,Misc expense,267.25,Miscellaneous
+2024-10-07,E004,Starbucks,Taxi from airport to hotel,386.86,Travel
+2025-02-16,E010,Delta Airlines,Coffee meeting with client,315.91,Beverages
+2024-02-05,E007,Marriott,Morning latte,212.35,Beverages
+2025-02-06,E006,Delta Airlines,Flight to conference,404.17,Travel
+2025-04-01,E006,Starbucks,Team coffee break,440.31,Beverages
+2025-01-09,E004,McDonalds,Dinner meeting,421.42,Food
+2025-05-31,E001,Marriott,Lunch with team,177.17,Food
+2024-07-22,E001,Uber,Hotel stay for business trip,330.95,Accommodation
+2024-05-04,E009,Uber,Lunch with team,326.81,Food
+2025-01-28,E003,Office Depot,Training course,136.54,Miscellaneous
+2025-04-27,E005,Office Depot,Flight to conference,169.64,Travel
+2025-08-10,E003,McDonalds,Morning latte,525.3624158860125,Beverages
+2025-06-24,E005,Uber,Morning latte,17.12,Beverages
+2024-04-23,E002,Uber,Pens and notebooks,372.01,Office Supply
+2024-05-25,E003,Starbucks,Pens and notebooks,328.87,Office Supply
+2024-04-01,E001,Starbucks,Dinner meeting,462.71,Food
+2025-08-02,E004,Marriott,Team coffee break,374.46,Beverages
+2025-03-02,E008,McDonalds,Flight to conference,292.53,Travel
+2024-07-09,E010,McDonalds,Overnight stay,470.9,Accommodation
+2024-09-24,E001,Uber,Lunch with team,383.99,Food
+2024-09-05,E002,McDonalds,Computer accessories,67.87,Office Supply
+2024-08-22,E007,Starbucks,Conference hotel,34.27,Accommodation
+2025-04-02,E010,Starbucks,Lunch with team,494.88,Food
+2025-08-05,E010,Office Depot,Software subscription,47.47,Miscellaneous
+2024-09-26,E010,Office Depot,Train ticket,195.73,Travel
+2025-07-06,E005,Delta Airlines,Client dinner,282.27,Food
+2025-05-02,E001,Amazon,Flight to conference,7.47,Travel
+2024-04-30,E008,Amazon,Software subscription,391.55,Miscellaneous
+2025-03-01,E005,Delta Airlines,Dinner meeting,143.71,Food
+2024-03-04,E003,Delta Airlines,Lunch with team,40.4,Food
+2025-05-26,E004,Amazon,Morning latte,215.22,Beverages
+2025-06-13,E006,McDonalds,Overnight stay,238.4,Accommodation
+2024-05-10,E002,Starbucks,Flight to conference,263.55,Travel
+2025-05-31,E008,Uber,Office supplies: printer paper,254.55,Office Supply
+2025-02-24,E002,Starbucks,Office supplies: printer paper,459.01,Office Supply
+2024-02-13,E007,Starbucks,Software subscription,432.35,Miscellaneous
+2024-01-16,E010,Amazon,Dinner meeting,405.83,Food
+2024-08-01,E005,Office Depot,Pens and notebooks,294.24,Office Supply
+2025-01-04,E007,Delta Airlines,Morning latte,971.0231489292289,Beverages
+2024-09-05,E009,Uber,Training course,401.35,Miscellaneous
+2024-10-28,E003,Office Depot,Training course,288.44,Miscellaneous
+2025-08-01,E010,Office Depot,Training course,167.38,Miscellaneous
+2025-08-06,E009,Office Depot,Client dinner,204.71,Food
+2024-02-13,E004,Marriott,Training course,77.04,Miscellaneous
+2024-04-08,E008,Delta Airlines,Train ticket,409.83,Travel
+2024-02-12,E005,Starbucks,Client dinner,415.12,Food
+2024-03-20,E001,Uber,Train ticket,118.52,Travel
+2024-07-01,E001,McDonalds,Overnight stay,375.46,Accommodation
+2025-02-09,E005,Starbucks,Software subscription,385.69,Miscellaneous
+2025-06-23,E003,McDonalds,Pens and notebooks,15.67,Office Supply
+2024-01-18,E010,McDonalds,Pens and notebooks,408.09,Office Supply
+2024-08-14,E006,McDonalds,Software subscription,158.05,Miscellaneous
+2025-05-14,E002,Office Depot,Software subscription,285.72,Miscellaneous
+2025-06-13,E009,Amazon,Flight to conference,287.57,Travel
+2024-09-03,E002,Marriott,Misc expense,185.15,Miscellaneous
+2025-06-28,E005,Starbucks,Team coffee break,187.27,Beverages
+2024-11-05,E004,Office Depot,Conference hotel,472.6,Accommodation
+2024-06-10,E004,Amazon,Client dinner,305.75,Food
+2025-08-07,E001,McDonalds,Hotel stay for business trip,380.1,Accommodation
+2024-06-27,E006,Delta Airlines,Software subscription,40.17,Miscellaneous
+2024-11-20,E002,Delta Airlines,Training course,360.14,Miscellaneous
+2025-06-23,E003,Marriott,Dinner meeting,160.28,Food
+2024-07-19,E008,Office Depot,Flight to conference,453.18,Travel
+2025-05-05,E003,Amazon,Office supplies: printer paper,70.47,Office Supply
+2024-07-27,E010,Marriott,Misc expense,409.9,Miscellaneous
+2025-06-27,E006,McDonalds,Software subscription,415.92,Miscellaneous
+2024-04-06,E008,McDonalds,Misc expense,318.88,Miscellaneous
+2024-12-16,E008,Marriott,Misc expense,398.35,Miscellaneous
+2025-02-21,E010,Office Depot,Dinner meeting,102.42,Food
+2024-07-21,E004,Uber,Hotel stay for business trip,416.87,Accommodation
+2024-04-23,E010,Delta Airlines,Taxi from airport to hotel,212.08,Travel
+2025-06-16,E003,Office Depot,Misc expense,390.35,Miscellaneous
+2025-03-16,E009,Delta Airlines,Office supplies: printer paper,270.21,Office Supply
+2025-06-20,E005,Uber,Train ticket,350.86,Travel
+2025-04-14,E009,Uber,Software subscription,39.71,Miscellaneous
+2025-04-10,E002,McDonalds,Hotel stay for business trip,79.75,Accommodation
+2025-06-30,E010,Delta Airlines,Overnight stay,185.06,Accommodation
+2025-02-01,E003,Office Depot,Morning latte,1461.3606129391721,Beverages
+2025-03-14,E002,Office Depot,Misc expense,171.62,Miscellaneous
+2024-08-15,E008,Starbucks,Lunch with team,137.3,Food
+2024-03-02,E006,Amazon,Conference hotel,401.4,Accommodation
+2024-06-01,E002,Uber,Team coffee break,278.73,Beverages
+2025-03-08,E010,Amazon,Train ticket,3353.0971066026486,Travel
+2025-07-31,E007,Office Depot,Team coffee break,60.53,Beverages
+2024-05-30,E010,Delta Airlines,Software subscription,218.64,Miscellaneous
+2025-04-02,E003,Uber,Overnight stay,46.54,Accommodation
+2025-08-04,E003,Marriott,Training course,303.05,Miscellaneous
+2024-09-14,E003,Amazon,Misc expense,219.84,Miscellaneous
+2024-10-23,E004,Marriott,Client dinner,1398.6436778405248,Food
+2025-05-01,E009,Uber,Misc expense,1904.6926695200113,Miscellaneous
+2025-04-10,E010,Starbucks,Train ticket,51.55,Travel
+2024-11-30,E006,Office Depot,Taxi from airport to hotel,289.18,Travel
+2024-01-19,E007,Amazon,Taxi from airport to hotel,410.49,Travel
+2024-03-27,E002,Starbucks,Software subscription,468.5,Miscellaneous
+2024-02-11,E001,Office Depot,Software subscription,89.29,Miscellaneous
+2024-04-26,E004,Office Depot,Pens and notebooks,216.58,Office Supply
+2024-10-20,E009,Office Depot,Client dinner,2672.0631553750486,Food
+2025-08-18,E003,Marriott,Coffee meeting with client,200.51,Beverages
+2025-05-01,E004,Amazon,Hotel stay for business trip,119.92,Accommodation
+2024-05-21,E009,Delta Airlines,Dinner meeting,15.03,Food
+2024-06-25,E004,Office Depot,Coffee meeting with client,348.18,Beverages
+2025-02-03,E009,Delta Airlines,Train ticket,3203.8828316122244,Travel
+2025-05-21,E008,Delta Airlines,Computer accessories,303.76,Office Supply
+2025-01-27,E004,McDonalds,Flight to conference,358.41,Travel
+2024-01-28,E002,Uber,Computer accessories,219.69,Office Supply
+2025-04-18,E004,Uber,Office supplies: printer paper,426.82,Office Supply
+2025-05-24,E008,McDonalds,Office supplies: printer paper,155.55,Office Supply
+2024-05-02,E008,McDonalds,Conference hotel,69.92,Accommodation
+2025-07-25,E002,McDonalds,Morning latte,372.07,Beverages
+2024-05-28,E008,Delta Airlines,Pens and notebooks,466.38,Office Supply
+2024-12-16,E006,Amazon,Client dinner,255.82,Food
+2025-08-18,E003,McDonalds,Client dinner,312.23,Food
+2024-08-16,E010,Delta Airlines,Pens and notebooks,217.31,Office Supply
+2025-02-20,E002,Uber,Software subscription,450.05,Miscellaneous
+2024-04-10,E009,McDonalds,Hotel stay for business trip,339.4,Accommodation
+2024-04-14,E002,Amazon,Client dinner,283.84,Food
+2024-12-30,E001,Office Depot,Client dinner,361.46,Food
+2025-08-08,E007,Office Depot,Computer accessories,16.25,Office Supply
+2025-05-13,E008,Marriott,Taxi from airport to hotel,2306.8593036058287,Travel
+2024-09-06,E002,Office Depot,Coffee meeting with client,249.29,Beverages
+2025-05-10,E006,Starbucks,Misc expense,94.37,Miscellaneous
+2025-08-07,E009,Office Depot,Dinner meeting,309.99,Food
+2025-06-10,E005,McDonalds,Coffee meeting with client,340.73,Beverages
+2024-07-17,E003,Marriott,Computer accessories,499.88,Office Supply
+2025-02-24,E006,McDonalds,Coffee meeting with client,68.77,Beverages
+2025-06-17,E006,Marriott,Computer accessories,1156.471119070746,Office Supply
+2024-02-25,E008,McDonalds,Pens and notebooks,146.05,Office Supply
+2024-06-19,E001,Delta Airlines,Coffee meeting with client,88.95,Beverages
+2024-03-14,E008,Marriott,Client dinner,468.92,Food
+2025-03-02,E003,Marriott,Dinner meeting,495.73,Food
+2024-09-29,E007,Amazon,Taxi from airport to hotel,398.63,Travel
+2025-04-18,E009,Amazon,Train ticket,104.72,Travel
+2024-11-29,E007,McDonalds,Lunch with team,208.24,Food
+2024-02-13,E006,Delta Airlines,Dinner meeting,339.1,Food
+2024-04-16,E007,Office Depot,Overnight stay,73.42,Accommodation
+2024-03-10,E005,Marriott,Pens and notebooks,224.18,Office Supply
+2024-05-28,E005,Uber,Conference hotel,262.45,Accommodation
+2024-09-05,E008,Uber,Morning latte,247.27,Beverages
+2024-03-03,E004,Office Depot,Team coffee break,206.46,Beverages
+2025-04-08,E008,Delta Airlines,Taxi from airport to hotel,185.44,Travel
+2025-02-27,E008,Uber,Training course,235.79,Miscellaneous
+2025-03-05,E009,Delta Airlines,Hotel stay for business trip,78.26,Accommodation
+2024-10-23,E008,McDonalds,Office supplies: printer paper,130.47,Office Supply
+2024-10-28,E003,Marriott,Computer accessories,413.6,Office Supply
+2024-08-24,E001,Starbucks,Client dinner,99.97,Food
+2025-03-13,E010,Delta Airlines,Conference hotel,461.36,Accommodation
+2025-01-16,E005,Uber,Coffee meeting with client,199.47,Beverages
+2024-10-17,E010,Amazon,Taxi from airport to hotel,51.98,Travel
+2025-06-21,E002,Office Depot,Morning latte,14.14,Beverages
+2024-04-20,E008,Marriott,Taxi from airport to hotel,196.19,Travel
+2024-02-21,E003,Amazon,Software subscription,49.7,Miscellaneous
+2024-08-18,E006,McDonalds,Coffee meeting with client,361.84,Beverages
+2024-10-22,E010,Delta Airlines,Flight to conference,281.68,Travel
+2024-03-17,E009,McDonalds,Dinner meeting,365.8,Food
+2024-04-02,E005,Uber,Software subscription,451.14,Miscellaneous
+2024-09-07,E007,McDonalds,Hotel stay for business trip,36.13,Accommodation
+2024-04-28,E008,Marriott,Hotel stay for business trip,475.84,Accommodation
+2025-01-16,E001,Office Depot,Client dinner,6.35,Food
+2024-11-02,E006,Delta Airlines,Flight to conference,448.97,Travel
+2025-01-24,E002,Uber,Software subscription,131.32,Miscellaneous
+2024-03-16,E010,Marriott,Flight to conference,236.99,Travel
+2025-01-03,E004,Office Depot,Computer accessories,219.43,Office Supply
+2025-03-05,E009,Starbucks,Morning latte,375.2,Beverages
+2025-02-13,E010,McDonalds,Flight to conference,257.61,Travel
+2025-05-08,E009,Amazon,Computer accessories,15.62,Office Supply
+2025-02-10,E007,Amazon,Flight to conference,447.18,Travel
+2024-11-01,E005,Delta Airlines,Office supplies: printer paper,306.65,Office Supply
+2025-02-25,E008,Uber,Pens and notebooks,351.73,Office Supply
+2025-01-22,E005,Starbucks,Flight to conference,159.17,Travel
+2024-01-23,E008,Amazon,Overnight stay,363.78,Accommodation
+2024-11-28,E002,McDonalds,Hotel stay for business trip,480.32,Accommodation
+2025-02-03,E002,Starbucks,Hotel stay for business trip,185.39,Accommodation
+2024-03-26,E006,Amazon,Coffee meeting with client,393.26,Beverages
+2024-05-12,E002,Delta Airlines,Training course,195.37,Miscellaneous
+2024-03-22,E003,Office Depot,Dinner meeting,171.23,Food
+2025-05-26,E010,Marriott,Conference hotel,290.8,Accommodation
+2025-07-05,E004,McDonalds,Taxi from airport to hotel,317.46,Travel
+2024-06-24,E008,Uber,Training course,64.24,Miscellaneous
+2024-06-12,E006,McDonalds,Overnight stay,85.6,Accommodation
+2024-04-14,E005,Amazon,Coffee meeting with client,225.71,Beverages
+2024-09-06,E003,Delta Airlines,Lunch with team,157.33,Food
+2025-06-13,E005,Delta Airlines,Dinner meeting,115.31,Food
+2025-07-02,E008,Office Depot,Pens and notebooks,125.67,Office Supply
+2024-01-24,E005,Uber,Client dinner,464.84,Food
+2024-01-08,E004,Uber,Client dinner,59.36,Food
+2025-07-22,E006,Amazon,Train ticket,92.69,Travel
+2024-01-08,E006,Office Depot,Conference hotel,423.86,Accommodation
+2025-02-04,E004,Starbucks,Pens and notebooks,165.41,Office Supply
+2024-09-24,E003,Delta Airlines,Pens and notebooks,389.86,Office Supply
+2024-03-15,E002,Marriott,Computer accessories,440.16,Office Supply
+2024-04-25,E001,Delta Airlines,Pens and notebooks,197.82,Office Supply
+2024-11-04,E009,Office Depot,Pens and notebooks,216.8544120969721,Office Supply
+2025-08-22,E002,Uber,Training course,322.31,Miscellaneous
+2025-08-19,E001,Starbucks,Training course,491.93,Miscellaneous
+2024-07-10,E006,Office Depot,Software subscription,212.55,Miscellaneous
+2024-09-23,E010,Amazon,Conference hotel,331.96,Accommodation
+2024-09-20,E008,Office Depot,Software subscription,439.41,Miscellaneous
+2024-01-21,E004,Marriott,Train ticket,362.16,Travel
+2025-05-28,E006,Starbucks,Software subscription,468.8,Miscellaneous
+2024-11-29,E008,Office Depot,Lunch with team,490.9,Food
+2024-07-05,E001,Marriott,Taxi from airport to hotel,160.73,Travel
+2024-11-17,E002,Office Depot,Client dinner,427.23,Food
+2024-03-21,E007,Starbucks,Train ticket,288.7,Travel
+2024-08-17,E001,Delta Airlines,Conference hotel,346.88,Accommodation
+2025-06-08,E009,Amazon,Pens and notebooks,276.29,Office Supply
+2024-03-20,E007,Amazon,Client dinner,37.05,Food
+2024-02-26,E008,Starbucks,Computer accessories,419.24,Office Supply
+2024-09-12,E001,Uber,Train ticket,320.9,Travel
+2025-07-22,E009,McDonalds,Hotel stay for business trip,341.7,Accommodation
+2024-11-08,E010,Starbucks,Coffee meeting with client,159.99,Beverages
+2024-05-09,E010,Marriott,Taxi from airport to hotel,104.02,Travel
+2025-05-02,E003,Office Depot,Lunch with team,2129.2678218836672,Food
+2025-07-03,E001,Marriott,Taxi from airport to hotel,433.72,Travel
+2024-01-30,E008,Amazon,Coffee meeting with client,61.75,Beverages
+2025-06-02,E009,Starbucks,Morning latte,187.63,Beverages
+2025-06-13,E007,Starbucks,Training course,104.92,Miscellaneous
+2024-03-29,E005,Starbucks,Morning latte,355.67,Beverages
+2024-07-19,E005,Uber,Computer accessories,277.45,Office Supply
+2024-11-16,E004,Office Depot,Taxi from airport to hotel,277.77,Travel
+2024-06-13,E001,Starbucks,Overnight stay,161.53,Accommodation
+2024-06-16,E006,Amazon,Lunch with team,264.06,Food
+2025-01-30,E010,Uber,Hotel stay for business trip,299.55,Accommodation
+2025-02-13,E001,McDonalds,Dinner meeting,235.16,Food
+2024-12-15,E004,Uber,Misc expense,32.05,Miscellaneous
+2024-05-07,E004,Marriott,Train ticket,186.01,Travel
+2024-02-29,E007,Amazon,Team coffee break,352.0,Beverages
+2025-03-30,E009,Office Depot,Coffee meeting with client,295.16,Beverages
+2024-11-08,E004,Starbucks,Conference hotel,305.09,Accommodation
+2025-04-29,E009,Marriott,Software subscription,118.75,Miscellaneous
+2024-03-11,E001,McDonalds,Computer accessories,363.4,Office Supply
+2025-07-17,E007,Starbucks,Hotel stay for business trip,91.24,Accommodation
+2025-02-23,E009,Delta Airlines,Flight to conference,360.11,Travel
+2025-07-17,E009,Delta Airlines,Overnight stay,2665.182681044312,Accommodation
+2024-06-07,E005,McDonalds,Train ticket,200.38,Travel
+2024-05-06,E009,Delta Airlines,Flight to conference,465.83,Travel
+2024-08-07,E002,Marriott,Computer accessories,345.01,Office Supply
+2024-09-02,E004,Starbucks,Hotel stay for business trip,418.1,Accommodation
+2025-02-27,E005,Starbucks,Flight to conference,46.12,Travel
+2024-10-10,E010,Starbucks,Training course,307.38,Miscellaneous
+2024-11-01,E007,Delta Airlines,Conference hotel,269.89,Accommodation
+2025-05-11,E001,Starbucks,Computer accessories,52.81,Office Supply
+2025-05-06,E008,Starbucks,Hotel stay for business trip,293.4,Accommodation
+2025-04-04,E005,McDonalds,Flight to conference,364.34,Travel
+2024-06-16,E009,Office Depot,Team coffee break,2210.294892089305,Beverages
+2024-12-17,E005,Marriott,Client dinner,37.28,Food
+2024-05-30,E003,McDonalds,Lunch with team,493.26,Food
+2024-03-31,E005,Starbucks,Hotel stay for business trip,236.5,Accommodation
+2024-11-27,E006,Amazon,Computer accessories,389.75,Office Supply
+2024-09-08,E010,Amazon,Conference hotel,20.47,Accommodation
+2024-07-12,E002,McDonalds,Taxi from airport to hotel,282.16,Travel
+2025-03-24,E003,Uber,Misc expense,71.28,Miscellaneous
+2025-01-13,E004,Delta Airlines,Lunch with team,398.51,Food
+2024-06-23,E002,Amazon,Computer accessories,327.66,Office Supply
+2025-06-24,E004,Office Depot,Conference hotel,372.8,Accommodation
+2024-12-10,E007,Uber,Train ticket,388.87,Travel
+2025-08-01,E008,Delta Airlines,Coffee meeting with client,241.96,Beverages
+2025-06-30,E005,Office Depot,Team coffee break,78.16,Beverages
+2024-06-26,E003,Amazon,Dinner meeting,135.35,Food
+2024-09-12,E008,Delta Airlines,Lunch with team,212.13,Food
+2024-04-02,E008,Uber,Morning latte,268.96,Beverages
+2025-06-27,E002,Starbucks,Overnight stay,468.75,Accommodation
+2024-01-20,E007,Amazon,Overnight stay,174.86509683082463,Accommodation
+2024-12-10,E001,Marriott,Coffee meeting with client,381.67,Beverages
+2024-01-30,E009,Delta Airlines,Flight to conference,5.14,Travel
+2025-05-25,E001,Delta Airlines,Overnight stay,157.57,Accommodation
+2025-05-18,E010,Delta Airlines,Coffee meeting with client,236.34,Beverages
+2025-03-31,E007,Office Depot,Hotel stay for business trip,456.48,Accommodation
+2025-04-09,E007,Amazon,Flight to conference,180.76,Travel
+2025-01-19,E001,Amazon,Computer accessories,155.62,Office Supply
+2024-07-12,E004,Marriott,Conference hotel,164.89,Accommodation
+2024-09-19,E010,Office Depot,Flight to conference,99.89,Travel
+2025-03-23,E004,Marriott,Overnight stay,631.2724032218533,Accommodation
+2025-03-13,E001,Marriott,Lunch with team,420.04,Food
+2024-04-02,E007,Starbucks,Conference hotel,496.8,Accommodation
+2024-09-18,E007,McDonalds,Train ticket,1349.6659143710267,Travel
+2024-04-30,E006,Marriott,Dinner meeting,213.07,Food
+2024-11-07,E002,McDonalds,Dinner meeting,1868.5384354523828,Food
+2025-04-16,E005,Uber,Conference hotel,459.19,Accommodation
+2025-04-22,E004,Delta Airlines,Train ticket,479.65,Travel
+2024-04-07,E009,McDonalds,Dinner meeting,483.05,Food
+2024-10-25,E001,Marriott,Overnight stay,492.45,Accommodation
+2025-03-10,E007,Delta Airlines,Misc expense,236.46,Miscellaneous
+2024-08-13,E010,Delta Airlines,Hotel stay for business trip,300.97,Accommodation
+2025-04-16,E006,Office Depot,Training course,349.37,Miscellaneous
+2025-07-08,E005,Amazon,Conference hotel,360.27,Accommodation
+2025-07-19,E006,Starbucks,Dinner meeting,352.17,Food
+2024-03-14,E001,McDonalds,Client dinner,58.05,Food
+2025-06-13,E004,Delta Airlines,Conference hotel,73.71,Accommodation
+2024-12-02,E010,Starbucks,Client dinner,379.41,Food
+2024-07-15,E007,Amazon,Client dinner,497.69,Food
+2024-11-24,E009,McDonalds,Hotel stay for business trip,57.13,Accommodation
+2024-09-03,E006,Delta Airlines,Software subscription,52.11,Miscellaneous
+2025-05-08,E009,Amazon,Pens and notebooks,57.02,Office Supply
+2024-07-03,E001,Delta Airlines,Pens and notebooks,314.84,Office Supply
+2025-08-08,E008,Marriott,Client dinner,494.61,Food
+2024-08-13,E005,Starbucks,Flight to conference,24.42,Travel
+2024-02-05,E010,Uber,Misc expense,412.59,Miscellaneous
+2025-06-17,E008,Office Depot,Coffee meeting with client,338.55,Beverages
+2024-10-03,E004,Office Depot,Lunch with team,339.09,Food
+2024-12-11,E001,Uber,Software subscription,23.41,Miscellaneous
+2024-04-30,E006,Delta Airlines,Dinner meeting,147.74,Food
+2025-03-02,E007,Marriott,Client dinner,216.44371137558267,Food
+2025-02-17,E007,Office Depot,Computer accessories,369.0,Office Supply
+2024-11-04,E006,Delta Airlines,Overnight stay,109.16,Accommodation
+2025-04-16,E008,Office Depot,Hotel stay for business trip,107.31,Accommodation
+2024-04-28,E002,Office Depot,Software subscription,173.26,Miscellaneous
+2025-01-24,E004,Starbucks,Flight to conference,174.38,Travel
+2025-02-11,E010,Office Depot,Morning latte,413.37,Beverages
+2025-03-27,E005,Marriott,Coffee meeting with client,95.06,Beverages
+2025-01-31,E003,Marriott,Client dinner,481.35,Food
+2025-03-24,E001,Starbucks,Taxi from airport to hotel,201.53,Travel
+2025-07-03,E009,McDonalds,Computer accessories,141.64,Office Supply
+2024-06-13,E001,Delta Airlines,Morning latte,142.96,Beverages
+2024-03-07,E001,Amazon,Pens and notebooks,207.42,Office Supply
+2024-11-07,E006,Uber,Client dinner,404.16,Food
+2025-06-04,E006,Office Depot,Coffee meeting with client,449.19,Beverages
+2025-07-21,E006,Amazon,Misc expense,91.47,Miscellaneous
+2025-01-29,E003,Marriott,Computer accessories,129.36,Office Supply
+2024-01-23,E006,Uber,Training course,365.46,Miscellaneous
+2024-10-06,E001,Starbucks,Train ticket,438.04,Travel
+2024-12-16,E010,McDonalds,Office supplies: printer paper,171.31,Office Supply
+2024-04-20,E010,Uber,Overnight stay,233.9,Accommodation
+2024-03-13,E002,McDonalds,Pens and notebooks,30.6,Office Supply
+2025-08-23,E010,Starbucks,Lunch with team,76.67,Food
+2024-10-18,E004,Office Depot,Computer accessories,324.9,Office Supply
+2024-09-08,E008,Starbucks,Hotel stay for business trip,243.77,Accommodation
+2024-02-25,E005,Delta Airlines,Computer accessories,358.14,Office Supply
+2024-08-01,E007,Marriott,Training course,208.45,Miscellaneous
+2024-11-24,E006,Office Depot,Taxi from airport to hotel,356.86,Travel
+2024-06-25,E002,Office Depot,Pens and notebooks,103.18,Office Supply
+2024-03-14,E007,Office Depot,Conference hotel,302.35,Accommodation
+2025-04-20,E010,Uber,Conference hotel,411.0,Accommodation
+2025-02-01,E006,Amazon,Office supplies: printer paper,19.06,Office Supply
+2024-03-04,E008,Uber,Misc expense,372.88,Miscellaneous
+2024-12-15,E002,Starbucks,Taxi from airport to hotel,211.74,Travel
+2025-06-12,E006,Uber,Coffee meeting with client,138.04,Beverages
+2024-09-01,E001,Office Depot,Morning latte,247.63,Beverages
+2025-06-26,E007,Uber,Training course,393.66,Miscellaneous
+2024-12-21,E009,Starbucks,Training course,287.78,Miscellaneous
+2024-04-02,E004,Starbucks,Coffee meeting with client,255.23,Beverages
+2024-09-15,E010,McDonalds,Pens and notebooks,255.93,Office Supply
+2025-02-21,E004,McDonalds,Coffee meeting with client,140.41,Beverages
+2024-09-23,E006,Delta Airlines,Overnight stay,131.86,Accommodation
+2025-01-11,E004,Uber,Misc expense,106.76,Miscellaneous
+2024-03-09,E010,Delta Airlines,Lunch with team,435.61,Food
+2024-03-18,E004,Marriott,Flight to conference,443.26,Travel
+2024-06-15,E005,Marriott,Computer accessories,39.34,Office Supply
+2024-09-03,E001,Delta Airlines,Dinner meeting,4693.886109942391,Food
+2024-07-30,E009,Office Depot,Train ticket,485.06,Travel
+2024-01-15,E003,Amazon,Dinner meeting,479.41,Food
+2025-04-27,E002,Marriott,Flight to conference,365.51,Travel
+2025-07-22,E006,Office Depot,Hotel stay for business trip,240.88,Accommodation
+2025-06-10,E010,Amazon,Train ticket,78.91,Travel
+2024-08-11,E006,Uber,Overnight stay,176.28,Accommodation
+2025-04-12,E005,Marriott,Hotel stay for business trip,329.79,Accommodation
+2024-12-15,E002,Starbucks,Software subscription,403.14,Miscellaneous
+2024-05-21,E001,Marriott,Office supplies: printer paper,319.51,Office Supply
+2025-02-08,E001,Marriott,Conference hotel,178.11,Accommodation
+2024-01-02,E007,Starbucks,Flight to conference,43.88,Travel
+2024-09-26,E007,Amazon,Pens and notebooks,75.12,Office Supply
+2025-06-16,E009,Delta Airlines,Team coffee break,137.25,Beverages
+2024-08-22,E001,Uber,Lunch with team,34.64,Food
+2024-04-10,E002,Marriott,Flight to conference,480.32,Travel
+2024-05-21,E010,Delta Airlines,Dinner meeting,426.1,Food
+2025-03-01,E005,Starbucks,Conference hotel,452.79,Accommodation
+2024-07-02,E001,Starbucks,Software subscription,165.46,Miscellaneous
+2024-09-15,E008,Delta Airlines,Coffee meeting with client,90.36,Beverages
+2025-06-24,E005,McDonalds,Training course,238.87,Miscellaneous
+2024-03-14,E002,Delta Airlines,Client dinner,184.73,Food
+2025-01-29,E003,Starbucks,Train ticket,271.9,Travel
+2024-08-29,E010,Delta Airlines,Misc expense,242.76,Miscellaneous
+2025-08-05,E010,Office Depot,Hotel stay for business trip,356.36,Accommodation
+2025-03-26,E010,Amazon,Train ticket,491.29,Travel
+2025-08-18,E008,Uber,Training course,119.08,Miscellaneous
+2025-07-19,E003,Office Depot,Dinner meeting,435.67,Food
+2024-02-01,E009,McDonalds,Overnight stay,488.34,Accommodation
+2024-04-23,E004,Amazon,Software subscription,9.86,Miscellaneous
+2025-01-04,E005,Starbucks,Morning latte,8.89,Beverages
+2025-03-27,E003,Office Depot,Morning latte,225.24,Beverages
+2024-07-12,E002,Starbucks,Taxi from airport to hotel,51.55,Travel
+2025-06-14,E008,McDonalds,Morning latte,469.68,Beverages
+2025-06-16,E005,Uber,Overnight stay,384.3,Accommodation
+2024-03-03,E006,Marriott,Taxi from airport to hotel,247.45,Travel
+2025-07-09,E003,Delta Airlines,Computer accessories,396.33,Office Supply
+2024-06-08,E002,Delta Airlines,Pens and notebooks,92.51,Office Supply
+2025-07-02,E004,Starbucks,Conference hotel,486.1,Accommodation
